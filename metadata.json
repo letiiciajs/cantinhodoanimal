@@ -1,0 +1,7 @@
+{
+  "name": "Cantinho do Animal",
+  "description": "Clínica Veterinária 24h em Belo Horizonte. Cuidado completo para cães e gatos com equipe especializada e infraestrutura moderna.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
